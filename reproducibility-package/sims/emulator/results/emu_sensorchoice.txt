@@ -1,0 +1,12 @@
+model               : sensorchoice
+simulated time      : 12 s, 171 trace lines, malformed lines: 0
+tasks / free heap   : 20 / 53328 bytes at scheduler start
+firings             : 70, illegal: 0, anomalies: 0
+releases / requests : 71 / 23
+distinct markings   : 3
+last firing at      : 11.802 s
+firing sequence     : senseB toB retB senseB toB retB senseB toB retB senseB toB retB senseB toB retB senseB toB retB senseB toB retB senseB toB retB senseB toB retB senseB toB retB ...
+final marking (ref) : {"part":1,"idleA":0,"idleB":0,"okA":0,"okB":1,"doneA":0,"doneB":0}
+LEDs                : 1000000  (part idleA idleB okA okB doneA doneB)
+LEDs match marking  : NO (sampled inside a transfer)
+mean interval       : 166665.5 us per firing

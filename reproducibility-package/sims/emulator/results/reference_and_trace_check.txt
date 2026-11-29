@@ -1,0 +1,6 @@
+jobshop: 2 legal firings, 1 releases, 4 requests, 3/6 reference markings, 0 malformed lines; dead marking after the last firing at 0.302 s
+jobshop_rev: 2 legal firings, 0 releases, 4 requests, 3/6 reference markings, 0 malformed lines; dead marking after the last firing at 0.302 s
+levelcrossing: 53 legal firings, 0 releases, 0 requests, 8/9 reference markings, 0 malformed lines; a transition enabled after the last firing at 11.902 s
+parking: 176 legal firings, 22 releases, 20 requests, 34/109 reference markings, 0 malformed lines; a transition enabled after the last firing at 11.902 s
+sensorchoice: 70 legal firings, 71 releases, 23 requests, 3/3 reference markings, 0 malformed lines; a transition enabled after the last firing at 11.802 s
+sensorchoice_v1: 1 legal firings, 0 releases, 0 requests, 2/3 reference markings, 0 malformed lines; a transition enabled after the last firing at 0.302 s

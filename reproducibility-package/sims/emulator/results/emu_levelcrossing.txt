@@ -1,0 +1,13 @@
+model               : levelcrossing
+simulated time      : 12 s, 60 trace lines, malformed lines: 0
+tasks / free heap   : 25 / 42088 bytes at scheduler start
+firings             : 53, illegal: 0, anomalies: 0
+releases / requests : 0 / 0
+reference predicate : zone > 0 implies gDown > 0: holds in every replayed reference marking
+distinct markings   : 8
+last firing at      : 11.902 s
+firing sequence     : sense lower lowered cross passed sense raise raised lower lowered cross passed sense raise raised lower lowered cross passed sense raise raised lower lowered cross passed sense raise raised lower ...
+final marking (ref) : {"far":0,"near":0,"zone":1,"evA":0,"evB":0,"okA":1,"okB":1,"gUp":0,"gDown":1,"mvDown":0,"mvUp":0,"go":0}
+LEDs                : 010000  (gUp gDown mvDown mvUp near zone)
+LEDs match marking  : NO (sampled inside a transfer)
+mean interval       : 223075.0 us per firing

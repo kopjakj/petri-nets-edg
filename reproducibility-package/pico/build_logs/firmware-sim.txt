@@ -1,0 +1,29 @@
+# firmware build, EDG_TARGET=sim (RP2040, pico)
+arm-none-eabi-gcc: arm-none-eabi-gcc (Arch Repository) 16.2.0
+cmake: cmake version 4.5.1
+ninja: 1.13.2
+pico-sdk: 2.1.1 bddd20f928ce76142793bef434d4f75f4af6e433
+FreeRTOS-Kernel (Raspberry Pi fork): 4f7299d6ea746b27a9dd19e87af568e34bd65b15
+command: cmake -S pico -B build-sim -G Ninja -DEDG_TARGET=sim -DPICO_NO_PICOTOOL=1 -DCMAKE_BUILD_TYPE=Release && cmake --build build-sim
+result: 8 executables linked, compiler warnings: 0, errors: 0
+
+## arm-none-eabi-size
+   text	   data	    bss	    dec	    hex	filename
+  30236	      0	 103912	 134148	  20c04	jobshop.elf
+  30236	      0	 103912	 134148	  20c04	jobshop_rev.elf
+  30516	      0	 104300	 134816	  20ea0	levelcrossing.elf
+  31156	      0	 104968	 136124	  213bc	parking.elf
+  30092	      0	 103804	 133896	  20b08	sensorchoice.elf
+  29532	      0	 103804	 133336	  208d8	sensorchoice_v1.elf
+  32796	      0	 104000	 136796	  2165c	kitting.elf
+  35036	      0	 104860	 139896	  22278	mixer.elf
+
+## sha256 of the .bin images
+492cca1d31d7a3a035bb04ec647271a7c1891bf72681f791e9921c8d90d72930  jobshop.bin
+961b5407d96a960a1f8ee86253c43d4bcfb21af5937796352de3012846fa92d0  jobshop_rev.bin
+2bbc7116878a13e592df9d96c7771ff94b812b96182057aa81b8b103ff748400  kitting.bin
+22ae791dd3f3924c8a260f47fef72ff627477d1bb9bfcd47070392ffd60f44a3  levelcrossing.bin
+65291448ec0c353961e1be5583a42d6954b97fd05eadb4ad0f62f123f38d1306  mixer.bin
+3604dcb07fafe7f260ac0e8951557534f730a865ca0dbf0128df7e3178ac4ea7  parking.bin
+13c6f6d8fcd7f3807452e0738aad6be2f484f1d84e76a4ad79a7a346decde1a7  sensorchoice.bin
+9157f1804d77185d2bbb95cc58371b6851a6eaea7665b429bb93645ee194f160  sensorchoice_v1.bin

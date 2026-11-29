@@ -1,0 +1,13 @@
+model               : parking
+simulated time      : 12 s, 225 trace lines, malformed lines: 0
+tasks / free heap   : 32 / 26360 bytes at scheduler start
+firings             : 176, illegal: 0, anomalies: 0
+releases / requests : 22 / 20
+reference predicate : FreePlaces + cars inside = 2: holds in every replayed reference marking
+distinct markings   : 34
+last firing at      : 11.902 s
+firing sequence     : ArriveIn1 ArriveOut1 LeaveIn1 ArriveIn1 got_ticket1 LeaveOut1 ArriveOut1 EnteredIn1 Enter12 ArriveIn1 Exit12 LeaveIn1 ArriveIn1 got_ticket1 Enter21 Exit21 EnteredIn1 paid1 ArriveIn1 LeaveIn1 ArriveIn1 EnteredOut1 ArriveOut1 got_ticket1 Enter12 Exit12 EnteredIn1 ArriveIn1 LeaveOut1 ArriveOut1 ...
+final marking (ref) : {"Out":0,"FreeIn1":0,"WaitingIn1":1,"EnteringIn1":0,"FreePlaces":0,"InArea1":2,"InArea2":0,"InSlop12":1,"OnSlop12":0,"InSlop21":1,"OnSlop21":0,"FreeOut1":0,"WaitingOut1":1,"EnteringOut1":0}
+LEDs                : 001000  (FreePlaces WaitingIn1 InArea1 InArea2 OnSlop12 OnSlop21)
+LEDs match marking  : yes, the marking before the last firing (deposit pending)
+mean interval       : 66285.5 us per firing

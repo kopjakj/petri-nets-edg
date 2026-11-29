@@ -1,0 +1,6 @@
+# Wokwi configuration -- the SIMULATOR build (RP2040 / Raspberry Pi Pico).
+# Build it first (from the package root): cmake -S pico -B build-sim -G Ninja -DEDG_TARGET=sim -DPICO_NO_PICOTOOL=1 && cmake --build build-sim
+# (Wokwi emulates the RP2040 only; the RP2350 build lives in build-hw/.)
+[wokwi]
+version = 1
+firmware = '../../../build-sim/kitting.elf'
